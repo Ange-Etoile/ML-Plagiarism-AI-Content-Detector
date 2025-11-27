@@ -1,6 +1,6 @@
-# 🧠 Vérificateur d'Intégrité : Détection IA & Plagiat (ML)
+#  Vérificateur d'Intégrité : Détection IA & Plagiat (ML)
 
-## 🎯 Double Objectif
+## Double Objectif
 Application complète basée sur le **Machine Learning (ML)** et le **Traitement Automatique du Langage Naturel (NLP)**.
 
 1.  **Détection de Contenu IA :** Modèle ML entraîné pour prédire si le texte a été généré par un LLM (e.g., ChatGPT).
@@ -8,7 +8,7 @@ Application complète basée sur le **Machine Learning (ML)** et le **Traitement
 
 ---
 
-## 🧠 Méthodologie et Technologies Clés
+## Méthodologie et Technologies Clés
 | Domaine | Outils et Technologies | Rôle dans le Projet |
 | :--- | :--- | :--- |
 | **Machine Learning (ML)** | Scikit-learn (`LogisticRegression`, `RandomForestClassifier`) | Modèles de classification pour la détection IA. |
@@ -17,6 +17,6 @@ Application complète basée sur le **Machine Learning (ML)** et le **Traitement
 
 
 
-## ⚙️ Exécution Locale
+## Exécution Locale
 1.  Installez les dépendances : `pip install -r requirements.txt`
 2.  Lancez l'application : `streamlit run app.py`
